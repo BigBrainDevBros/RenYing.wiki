@@ -15,5 +15,6 @@
 - [Architecture And Development / 架构](Architecture-and-Development)
 - [Testing And CI / 测试](Testing-and-CI)
 - [Contributing / 参与开发](Contributing)
+- [Version History / 版本迭代史](Version-History)
 
 [▶ Play / 游玩](https://amfi-disable.github.io/RenYing/)
