@@ -4,27 +4,27 @@
 
 刃影是一款在浏览器里打开就能玩的水墨武侠格斗游戏：十六位侠客，单挑、2v2、3v3 车轮战，侠客列传，同袍肉鸽，开放世界，点对点联机。当前版本 **1.0.6**。
 
-**[▶ Play now / 立即游玩](https://amfi-disable.github.io/RenYing/)** · **[Repository / 仓库](https://github.com/AMFI-Disable/RenYing)** · **[Changelog / 更新日志](https://github.com/AMFI-Disable/RenYing/blob/main/changelog.md)** · **[Version History / 版本迭代史](Version-History)**
+**[▶ Play now / 立即游玩](https://amfi-disable.github.io/RenYing/)** · **[Repository / 仓库](https://github.com/AMFI-Disable/RenYing)** · **[Changelog / 更新日志](https://github.com/AMFI-Disable/RenYing/blob/main/docs/history/changelog.md)** · **[Version History / 版本迭代史](version-history.md)**
 
 ## For Players / 玩家
 
 | Page | What is in it |
 | :--- | :--- |
-| [Getting Started / 新手指南](Getting-Started) | Online and offline editions, language, controls, your first match |
-| [Game Modes / 游戏模式](Game-Modes) | Every mode, what it needs, and how it plays |
-| [Heroes And Combat / 侠客与战斗](Heroes-and-Combat) | All 16 heroes, their skills, guard, parry and meter |
-| [Armory And Marketplace / 武库与市场](Armory-and-Marketplace) | Ink, weapon cases, tiers, reforges, the player market |
-| [Accounts And Cloud Saves / 账号与云存档](Accounts-and-Cloud-Saves) | Guest, local and cloud accounts, devices, sync, privacy |
-| [FAQ / 常见问题](FAQ) | Connection problems, lost progress, phones, school networks |
+| [Getting Started / 新手指南](getting-started.md) | Online and offline editions, language, controls, your first match |
+| [Game Modes / 游戏模式](game-modes.md) | Every mode, what it needs, and how it plays |
+| [Heroes And Combat / 侠客与战斗](heroes-and-combat.md) | All 16 heroes, their skills, guard, parry and meter |
+| [Armory And Marketplace / 武库与市场](armory-and-marketplace.md) | Ink, weapon cases, tiers, reforges, the player market |
+| [Accounts And Cloud Saves / 账号与云存档](accounts-and-cloud-saves.md) | Guest, local and cloud accounts, devices, sync, privacy |
+| [FAQ / 常见问题](faq.md) | Connection problems, lost progress, phones, school networks |
 
 ## For Developers / 开发者
 
 | Page | What is in it |
 | :--- | :--- |
-| [Multiplayer And Netcode / 联机与回滚同步](Multiplayer-and-Netcode) | WebRTC, rollback, checksums, TURN fallback, the open world server |
-| [Architecture And Development / 架构与开发](Architecture-and-Development) | Source layout, build script, data tables, the Worker and D1 |
-| [Testing And CI / 测试与 CI](Testing-and-CI) | Every test and audit, what it checks, and which workflow runs it |
-| [Contributing / 参与开发](Contributing) | Commit format, file names, who can merge |
+| [Multiplayer And Netcode / 联机与回滚同步](multiplayer-and-netcode.md) | WebRTC, rollback, checksums, TURN fallback, the open world server |
+| [Architecture And Development / 架构与开发](architecture-and-development.md) | Source layout, build script, data tables, the Worker and D1 |
+| [Testing And CI / 测试与 CI](testing-and-ci.md) | Every test and audit, what it checks, and which workflow runs it |
+| [Contributing / 参与开发](contributing.md) | Commit format, file names, who can merge |
 
 ## Credits / 制作
 

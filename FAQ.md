@@ -23,13 +23,13 @@ The game needs landscape. Turn the device sideways; touch controls appear automa
 
 ## Can I Play With Only A Keyboard / 能只用键盘玩吗
 
-Yes. Every screen works with arrow keys or WASD, `Enter` and `Esc`, and `X` attacks. Turn on 纯键盘模式 in Settings so the mouse does not attack. See [Getting Started](Getting-Started).
+Yes. Every screen works with arrow keys or WASD, `Enter` and `Esc`, and `X` attacks. Turn on 纯键盘模式 in Settings so the mouse does not attack. See [Getting Started](getting-started.md).
 
 可以。所有界面都能用方向键或 WASD、`Enter`、`Esc` 操作，`X` 是攻击。设置里打开纯键盘模式。
 
 ## Do Skins Make A Hero Stronger / 皮肤会变强吗
 
-No. Armory items are cosmetic only. See [Armory And Marketplace](Armory-and-Marketplace).
+No. Armory items are cosmetic only. See [Armory And Marketplace](armory-and-marketplace.md).
 
 不会，武库里的东西只改外观。
 
@@ -41,6 +41,6 @@ No. The game is free and open source, and there is nothing to buy with real mone
 
 ## I Found A Bug / 发现了 bug
 
-Open an [issue](https://github.com/AMFI-Disable/RenYing/issues/new/choose) with the steps, your browser and the game version. For anything that could let someone touch another player's account or items, follow [security.md](https://github.com/AMFI-Disable/RenYing/blob/main/security.md) instead.
+Open an [issue](https://github.com/AMFI-Disable/RenYing/issues/new/choose) with the steps, your browser and the game version. For anything that could let someone touch another player's account or items, follow [security.md](https://github.com/AMFI-Disable/RenYing/blob/main/.github/security.md) instead.
 
 在 [Issues](https://github.com/AMFI-Disable/RenYing/issues/new/choose) 写清楚步骤、浏览器和游戏版本。涉及别人账号或物品安全的问题请按 security.md 私下报告。
