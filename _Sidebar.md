@@ -4,6 +4,8 @@
 
 - [Getting Started / 新手指南](Getting-Started)
 - [Game Modes / 游戏模式](Game-Modes)
+- [Commander And Tactics / 指挥与战术](Commander-and-Tactics)
+- [Training Grounds / 训练场](Training-Grounds)
 - [Heroes And Combat / 侠客与战斗](Heroes-and-Combat)
 - [Armory And Marketplace / 武库与市场](Armory-and-Marketplace)
 - [Accounts And Cloud Saves / 账号与云存档](Accounts-and-Cloud-Saves)
